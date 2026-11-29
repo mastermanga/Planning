@@ -1,19 +1,5 @@
 [
   {
-    "title": "Las Vegas - Course",
-    "start": "2026-11-22T04:00:00Z",
-    "source": "f1calendar",
-    "url": "https://f1calendar.com/fr",
-    "googleSheetUrl": "",
-    "location": "Las Vegas",
-    "tags": [
-      "f1",
-      "formula1",
-      "sport_auto",
-      "course"
-    ]
-  },
-  {
     "title": "Réveil - Petit Dèj",
     "start": "2026-11-22T07:00:00",
     "end": "2026-11-22T07:50:00",
@@ -1003,19 +989,6 @@
     ]
   },
   {
-    "title": "⚽ [Bundesliga] Hamburger SV vs FC Bayern München",
-    "start": "2026-11-28T14:30:00Z",
-    "source": "football-data.org",
-    "url": "https://www.football-data.org/",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "foot",
-      "bundesliga",
-      "bayern"
-    ]
-  },
-  {
     "title": "Qatar - Essais Libres 3",
     "start": "2026-11-28T14:30:00Z",
     "source": "f1calendar",
@@ -1088,45 +1061,6 @@
     "location": "",
     "tags": [
       "matin"
-    ]
-  },
-  {
-    "title": "⚽ [Ligue 1] OGC Nice vs ES Troyes AC",
-    "start": "2026-11-28T19:45:00Z",
-    "source": "football-data.org",
-    "url": "https://www.football-data.org/",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "foot",
-      "ligue1",
-      "nice"
-    ]
-  },
-  {
-    "title": "⚽ [Ligue 1] Paris Saint-Germain FC vs FC Lorient",
-    "start": "2026-11-28T19:45:00Z",
-    "source": "football-data.org",
-    "url": "https://www.football-data.org/",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "foot",
-      "ligue1",
-      "psg"
-    ]
-  },
-  {
-    "title": "⚽ [Primera Division] Real Madrid CF vs Deportivo Alavés",
-    "start": "2026-11-28T20:00:00Z",
-    "source": "football-data.org",
-    "url": "https://www.football-data.org/",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "foot",
-      "liga",
-      "real_madrid"
     ]
   },
   {
@@ -3513,6 +3447,19 @@
   {
     "title": "⚽ [Premier League] Newcastle United FC vs Manchester City FC",
     "start": "2026-12-26T20:00:00Z",
+    "source": "football-data.org",
+    "url": "https://www.football-data.org/",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "foot",
+      "premier_league",
+      "manchester_city"
+    ]
+  },
+  {
+    "title": "⚽ [Premier League] Everton FC vs Manchester City FC",
+    "start": "2026-12-29T20:15:00Z",
     "source": "football-data.org",
     "url": "https://www.football-data.org/",
     "googleSheetUrl": "",
