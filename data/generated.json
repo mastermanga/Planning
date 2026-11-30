@@ -1,90 +1,5 @@
 [
   {
-    "title": "Réveil - Petit Dèj",
-    "start": "2026-11-23T07:00:00",
-    "end": "2026-11-23T07:50:00",
-    "source": "Anime (sheet)",
-    "url": "",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "matin"
-    ]
-  },
-  {
-    "title": "Marche - Pompe - Abdo",
-    "start": "2026-11-23T08:10:00",
-    "end": "2026-11-23T09:00:00",
-    "source": "Anime (sheet)",
-    "url": "",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "matin"
-    ]
-  },
-  {
-    "title": "job",
-    "start": "2026-11-23T09:15:00",
-    "end": "2026-11-23T12:00:00",
-    "source": "Anime (sheet)",
-    "url": "",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "matin"
-    ]
-  },
-  {
-    "title": "Domingo — LET'S PLAY GTA VI",
-    "start": "2026-11-23T12:00:00.000Z",
-    "end": "2026-11-23T19:30:00.000Z",
-    "source": "Twitch:domingo",
-    "url": "https://www.twitch.tv/domingo/schedule",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "twitch",
-      "domingo"
-    ]
-  },
-  {
-    "title": "Repas",
-    "start": "2026-11-23T12:15:00",
-    "end": "2026-11-23T13:29:00",
-    "source": "Anime (sheet)",
-    "url": "",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "matin"
-    ]
-  },
-  {
-    "title": "Formation",
-    "start": "2026-11-23T13:40:00",
-    "end": "2026-11-23T14:30:00",
-    "source": "Anime (sheet)",
-    "url": "",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "matin"
-    ]
-  },
-  {
-    "title": "JDR",
-    "start": "2026-11-23T14:45:00",
-    "end": "2026-11-23T16:30:00",
-    "source": "Anime (sheet)",
-    "url": "",
-    "googleSheetUrl": "",
-    "location": "",
-    "tags": [
-      "matin"
-    ]
-  },
-  {
     "title": "Free Time",
     "start": "2026-11-23T16:45:00",
     "end": "2026-11-23T19:30:00",
@@ -1184,6 +1099,32 @@
     ]
   },
   {
+    "title": "Domingo — PRÉ LIVE",
+    "start": "2026-11-30T18:30:00.000Z",
+    "end": "2026-11-30T19:30:00.000Z",
+    "source": "Twitch:domingo",
+    "url": "https://www.twitch.tv/domingo/schedule",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "twitch",
+      "domingo"
+    ]
+  },
+  {
+    "title": "Domingo — SOIRÉE AVEC LA TEAMMM",
+    "start": "2026-11-30T19:30:00.000Z",
+    "end": "2026-12-01T00:00:00.000Z",
+    "source": "Twitch:domingo",
+    "url": "https://www.twitch.tv/domingo/schedule",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "twitch",
+      "domingo"
+    ]
+  },
+  {
     "title": "Repas",
     "start": "2026-11-30T19:45:00",
     "end": "2026-11-30T20:20:00",
@@ -1253,6 +1194,19 @@
     "location": "",
     "tags": [
       "matin"
+    ]
+  },
+  {
+    "title": "Domingo — ON TERMINE GTA VI",
+    "start": "2026-12-01T12:00:00.000Z",
+    "end": "2026-12-01T19:00:00.000Z",
+    "source": "Twitch:domingo",
+    "url": "https://www.twitch.tv/domingo/schedule",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "twitch",
+      "domingo"
     ]
   },
   {
@@ -1434,6 +1388,32 @@
     ]
   },
   {
+    "title": "Domingo — PRÉ LIVE",
+    "start": "2026-12-02T15:30:00.000Z",
+    "end": "2026-12-02T16:00:00.000Z",
+    "source": "Twitch:domingo",
+    "url": "https://www.twitch.tv/domingo/schedule",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "twitch",
+      "domingo"
+    ]
+  },
+  {
+    "title": "Domingo — RAYMAN FT. XARI",
+    "start": "2026-12-02T16:00:00.000Z",
+    "end": "2026-12-02T18:00:00.000Z",
+    "source": "Twitch:domingo",
+    "url": "https://www.twitch.tv/domingo/schedule",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "twitch",
+      "domingo"
+    ]
+  },
+  {
     "title": "Free Time",
     "start": "2026-12-02T16:45:00",
     "end": "2026-12-02T19:30:00",
@@ -1443,6 +1423,19 @@
     "location": "",
     "tags": [
       "matin"
+    ]
+  },
+  {
+    "title": "Domingo — STREAM LIBRE",
+    "start": "2026-12-02T18:00:00.000Z",
+    "end": "2026-12-02T20:00:00.000Z",
+    "source": "Twitch:domingo",
+    "url": "https://www.twitch.tv/domingo/schedule",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "twitch",
+      "domingo"
     ]
   },
   {
@@ -1785,6 +1778,32 @@
     "location": "",
     "tags": [
       "anime"
+    ]
+  },
+  {
+    "title": "Domingo — PRÉ LIVE",
+    "start": "2026-12-04T18:30:00.000Z",
+    "end": "2026-12-04T19:00:00.000Z",
+    "source": "Twitch:domingo",
+    "url": "https://www.twitch.tv/domingo/schedule",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "twitch",
+      "domingo"
+    ]
+  },
+  {
+    "title": "Domingo — REACT - LOUPS GAROUS ÉP 1 & 2",
+    "start": "2026-12-04T19:00:00.000Z",
+    "end": "2026-12-04T21:00:00.000Z",
+    "source": "Twitch:domingo",
+    "url": "https://www.twitch.tv/domingo/schedule",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "twitch",
+      "domingo"
     ]
   },
   {
@@ -3315,6 +3334,78 @@
     ]
   },
   {
+    "title": "Réveil - Petit Dèj",
+    "start": "2026-12-14T07:00:00",
+    "end": "2026-12-14T07:50:00",
+    "source": "Anime (sheet)",
+    "url": "",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "matin"
+    ]
+  },
+  {
+    "title": "Marche - Pompe - Abdo",
+    "start": "2026-12-14T08:10:00",
+    "end": "2026-12-14T09:00:00",
+    "source": "Anime (sheet)",
+    "url": "",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "matin"
+    ]
+  },
+  {
+    "title": "job",
+    "start": "2026-12-14T09:15:00",
+    "end": "2026-12-14T12:00:00",
+    "source": "Anime (sheet)",
+    "url": "",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "matin"
+    ]
+  },
+  {
+    "title": "Repas",
+    "start": "2026-12-14T12:15:00",
+    "end": "2026-12-14T13:29:00",
+    "source": "Anime (sheet)",
+    "url": "",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "matin"
+    ]
+  },
+  {
+    "title": "Formation",
+    "start": "2026-12-14T13:40:00",
+    "end": "2026-12-14T14:30:00",
+    "source": "Anime (sheet)",
+    "url": "",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "matin"
+    ]
+  },
+  {
+    "title": "JDR",
+    "start": "2026-12-14T14:45:00",
+    "end": "2026-12-14T16:30:00",
+    "source": "Anime (sheet)",
+    "url": "",
+    "googleSheetUrl": "",
+    "location": "",
+    "tags": [
+      "matin"
+    ]
+  },
+  {
     "title": "⚽ [Bundesliga] FC Bayern München vs SV Werder Bremen",
     "start": "2026-12-18T19:30:00Z",
     "source": "football-data.org",
@@ -3355,7 +3446,7 @@
   },
   {
     "title": "⚽ [Primera Division] FC Barcelona vs Real Sociedad de Fútbol",
-    "start": "2026-12-20T00:00:00Z",
+    "start": "2026-12-19T20:00:00Z",
     "source": "football-data.org",
     "url": "https://www.football-data.org/",
     "googleSheetUrl": "",
@@ -3368,7 +3459,7 @@
   },
   {
     "title": "⚽ [Primera Division] RC Deportivo La Coruña vs Real Madrid CF",
-    "start": "2026-12-20T00:00:00Z",
+    "start": "2026-12-20T20:00:00Z",
     "source": "football-data.org",
     "url": "https://www.football-data.org/",
     "googleSheetUrl": "",
